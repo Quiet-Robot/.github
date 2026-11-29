@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="quiet-robot.svg" alt="Quiet Robot" width="72" height="72">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="quiet-robot-dark.svg">
+    <img src="quiet-robot.svg" alt="Quiet Robot" width="72" height="72">
+  </picture>
 </p>
 
 <h1 align="center">quiet robot</h1>
